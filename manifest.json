@@ -1,0 +1,100 @@
+{
+ "schema": 1,
+ "tag": "import-2026-12-14-seed",
+ "imported": "2026-12-14",
+ "source": "Seed: current live dataset (16 states) copied from the Covered Cart app repositories, where it was identical in dev and test.",
+ "packs": {
+  "ar-apl.json": {
+   "rows": 19339,
+   "bytes": 813541
+  },
+  "browse-ar.json": {
+   "rows": 6,
+   "bytes": 37524
+  },
+  "browse-ia.json": {
+   "rows": 13,
+   "bytes": 74782
+  },
+  "browse-il.json": {
+   "rows": 5,
+   "bytes": 33622
+  },
+  "browse-in.json": {
+   "rows": 6,
+   "bytes": 41596
+  },
+  "browse-ks.json": {
+   "rows": 6,
+   "bytes": 35426
+  },
+  "browse-ky.json": {
+   "rows": 10,
+   "bytes": 50954
+  },
+  "browse-mi.json": {
+   "rows": 13,
+   "bytes": 59848
+  },
+  "browse-mn.json": {
+   "rows": 6,
+   "bytes": 33899
+  },
+  "browse-mo.json": {
+   "rows": 6,
+   "bytes": 43131
+  },
+  "browse-ne.json": {
+   "rows": 6,
+   "bytes": 35602
+  },
+  "browse-oh.json": {
+   "rows": 6,
+   "bytes": 31164
+  },
+  "browse-sd.json": {
+   "rows": 6,
+   "bytes": 40768
+  },
+  "browse-tn.json": {
+   "rows": 6,
+   "bytes": 45264
+  },
+  "browse-va.json": {
+   "rows": 6,
+   "bytes": 42690
+  },
+  "browse-wi.json": {
+   "rows": 12,
+   "bytes": 63112
+  },
+  "browse-wv.json": {
+   "rows": 6,
+   "bytes": 46636
+  },
+  "il-apl.json": {
+   "rows": 14249,
+   "bytes": 770193
+  },
+  "mi-apl.json": {
+   "rows": 27070,
+   "bytes": 1375483
+  },
+  "mn-apl.json": {
+   "rows": 11342,
+   "bytes": 604644
+  },
+  "ne-apl.json": {
+   "rows": 6328,
+   "bytes": 378425
+  },
+  "states.json": {
+   "rows": 16,
+   "bytes": 3843
+  },
+  "va-apl.json": {
+   "rows": 16100,
+   "bytes": 905555
+  }
+ }
+}
