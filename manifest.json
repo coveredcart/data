@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "tag": "import-2026-12-14-stores-fix",
+ "tag": "import-2026-12-14-wave-5",
  "imported": "2026-12-14",
- "source": "Import 'stores-fix' via data-import.sh \u2014 changed: stores.json",
+ "source": "Import 'wave-5' via data-import.sh \u2014 changed: browse-dc.json states.json stores.json",
  "packs": {
   "ak-apl.json": {
    "rows": 11257,
@@ -43,6 +43,10 @@
   "browse-ct.json": {
    "rows": 6,
    "bytes": 59147
+  },
+  "browse-dc.json": {
+   "rows": 6,
+   "bytes": 40551
   },
   "browse-de.json": {
    "rows": 6,
@@ -289,12 +293,12 @@
    "bytes": 509995
   },
   "states.json": {
-   "rows": 50,
-   "bytes": 12700
+   "rows": 51,
+   "bytes": 12925
   },
   "stores.json": {
    "rows": 2,
-   "bytes": 9730
+   "bytes": 9750
   },
   "tx-apl.json": {
    "rows": 19200,
