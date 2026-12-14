@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "tag": "import-2026-12-14-seed",
+ "tag": "import-2026-12-14-translation-fix",
  "imported": "2026-12-14",
- "source": "Seed: current live dataset (16 states) copied from the Covered Cart app repositories, where it was identical in dev and test.",
+ "source": "Import 'translation-fix' via data-import.sh \u2014 changed: browse-mn.json browse-ne.json browse-oh.json",
  "packs": {
   "ar-apl.json": {
    "rows": 19339,
@@ -38,7 +38,7 @@
   },
   "browse-mn.json": {
    "rows": 6,
-   "bytes": 33899
+   "bytes": 33948
   },
   "browse-mo.json": {
    "rows": 6,
@@ -46,11 +46,11 @@
   },
   "browse-ne.json": {
    "rows": 6,
-   "bytes": 35602
+   "bytes": 35635
   },
   "browse-oh.json": {
    "rows": 6,
-   "bytes": 31164
+   "bytes": 31213
   },
   "browse-sd.json": {
    "rows": 6,
