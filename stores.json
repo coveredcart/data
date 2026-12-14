@@ -22,8 +22,12 @@
     "Private Selection"
    ],
    "states": [
+    "AK",
     "AR",
+    "AZ",
+    "CA",
     "CO",
+    "GA",
     "IL",
     "IN",
     "KS",
@@ -34,9 +38,16 @@
     "MS",
     "NC",
     "NE",
+    "NM",
+    "NV",
     "OH",
+    "OR",
+    "SC",
     "TN",
+    "TX",
+    "UT",
     "VA",
+    "WA",
     "WI",
     "WV",
     "WY"
@@ -193,10 +204,13 @@
     "Taste of Inspirations"
    ],
    "states": [
+    "DE",
+    "GA",
     "KY",
     "MD",
     "NC",
     "PA",
+    "SC",
     "TN",
     "VA",
     "WV"
@@ -210,6 +224,7 @@
     "Nature's Promise"
    ],
    "states": [
+    "DE",
     "MD",
     "PA",
     "VA",
@@ -223,6 +238,8 @@
     "Food City"
    ],
    "states": [
+    "AL",
+    "GA",
     "KY",
     "TN",
     "VA"
@@ -254,10 +271,20 @@
     "Open Nature"
    ],
    "states": [
+    "AK",
+    "AZ",
+    "CA",
     "CO",
+    "HI",
+    "ID",
     "MD",
+    "MT",
+    "NM",
+    "NV",
+    "OR",
     "SD",
     "VA",
+    "WA",
     "WY"
    ]
   },
@@ -282,6 +309,7 @@
     "Rouses"
    ],
    "states": [
+    "AL",
     "LA",
     "MS"
    ]
@@ -295,6 +323,9 @@
     "SE Grocers"
    ],
    "states": [
+    "AL",
+    "FL",
+    "GA",
     "LA",
     "MS"
    ]
@@ -307,7 +338,10 @@
     "Weis"
    ],
    "states": [
+    "DE",
     "MD",
+    "NJ",
+    "NY",
     "PA",
     "VA",
     "WV"
@@ -321,7 +355,11 @@
     "Bowl & Basket"
    ],
    "states": [
+    "CT",
+    "DE",
     "MD",
+    "NJ",
+    "NY",
     "PA"
    ]
   },
@@ -332,10 +370,183 @@
     "Wegmans"
    ],
    "states": [
+    "DE",
+    "MA",
     "MD",
     "NC",
+    "NJ",
+    "NY",
     "PA",
     "VA"
+   ]
+  },
+  {
+   "id": "publix",
+   "name": "Publix",
+   "brands": [
+    "Publix"
+   ],
+   "states": [
+    "AL",
+    "FL",
+    "GA",
+    "KY",
+    "NC",
+    "SC",
+    "TN",
+    "VA"
+   ]
+  },
+  {
+   "id": "heb",
+   "name": "H-E-B",
+   "brands": [
+    "H-E-B",
+    "Hill Country Fare",
+    "Mi Tienda"
+   ],
+   "states": [
+    "TX"
+   ]
+  },
+  {
+   "id": "winco",
+   "name": "WinCo Foods",
+   "short": "WinCo",
+   "brands": [
+    "WinCo"
+   ],
+   "states": [
+    "AZ",
+    "CA",
+    "ID",
+    "MT",
+    "NV",
+    "OK",
+    "OR",
+    "TX",
+    "UT",
+    "WA"
+   ]
+  },
+  {
+   "id": "staterbros",
+   "name": "Stater Bros.",
+   "brands": [
+    "Stater Bros."
+   ],
+   "states": [
+    "CA"
+   ]
+  },
+  {
+   "id": "savemart",
+   "name": "Save Mart & Lucky",
+   "short": "Save Mart",
+   "brands": [
+    "Save Mart",
+    "Lucky"
+   ],
+   "states": [
+    "CA",
+    "NV"
+   ]
+  },
+  {
+   "id": "stopandshop",
+   "name": "Stop & Shop",
+   "brands": [
+    "Stop & Shop"
+   ],
+   "states": [
+    "CT",
+    "MA",
+    "NJ",
+    "NY",
+    "RI"
+   ]
+  },
+  {
+   "id": "hannaford",
+   "name": "Hannaford",
+   "brands": [
+    "Hannaford",
+    "Nature's Promise"
+   ],
+   "states": [
+    "MA",
+    "ME",
+    "NH",
+    "NY",
+    "VT"
+   ]
+  },
+  {
+   "id": "shaws",
+   "name": "Shaw's & Star Market",
+   "short": "Shaw's",
+   "brands": [
+    "Shaw's",
+    "Star Market"
+   ],
+   "states": [
+    "MA",
+    "ME",
+    "NH",
+    "RI",
+    "VT"
+   ]
+  },
+  {
+   "id": "marketbasket",
+   "name": "Market Basket",
+   "brands": [
+    "Market Basket"
+   ],
+   "states": [
+    "MA",
+    "ME",
+    "NH",
+    "RI"
+   ]
+  },
+  {
+   "id": "ingles",
+   "name": "Ingles",
+   "brands": [
+    "Ingles",
+    "Laura Lynn"
+   ],
+   "states": [
+    "AL",
+    "GA",
+    "NC",
+    "SC",
+    "TN",
+    "VA"
+   ]
+  },
+  {
+   "id": "tops",
+   "name": "Tops",
+   "brands": [
+    "Tops"
+   ],
+   "states": [
+    "NY",
+    "PA",
+    "VT"
+   ]
+  },
+  {
+   "id": "foodland",
+   "name": "Foodland",
+   "brands": [
+    "Foodland",
+    "Maika'i"
+   ],
+   "states": [
+    "HI"
    ]
   }
  ],
@@ -503,6 +714,118 @@
   [
    "hornbacher",
    "coborns"
+  ],
+  [
+   "fred meyer",
+   "kroger"
+  ],
+  [
+   "qfc",
+   "kroger"
+  ],
+  [
+   "ralphs",
+   "kroger"
+  ],
+  [
+   "food 4 less",
+   "kroger"
+  ],
+  [
+   "fry's",
+   "kroger"
+  ],
+  [
+   "frys",
+   "kroger"
+  ],
+  [
+   "smith's",
+   "kroger"
+  ],
+  [
+   "smiths",
+   "kroger"
+  ],
+  [
+   "vons",
+   "safeway"
+  ],
+  [
+   "carrs",
+   "safeway"
+  ],
+  [
+   "publix",
+   "publix"
+  ],
+  [
+   "h-e-b",
+   "heb"
+  ],
+  [
+   "heb",
+   "heb"
+  ],
+  [
+   "hill country fare",
+   "heb"
+  ],
+  [
+   "winco",
+   "winco"
+  ],
+  [
+   "stater",
+   "staterbros"
+  ],
+  [
+   "save mart",
+   "savemart"
+  ],
+  [
+   "foodmaxx",
+   "savemart"
+  ],
+  [
+   "stop & shop",
+   "stopandshop"
+  ],
+  [
+   "stop and shop",
+   "stopandshop"
+  ],
+  [
+   "hannaford",
+   "hannaford"
+  ],
+  [
+   "shaw",
+   "shaws"
+  ],
+  [
+   "star market",
+   "shaws"
+  ],
+  [
+   "market basket",
+   "marketbasket"
+  ],
+  [
+   "ingles",
+   "ingles"
+  ],
+  [
+   "laura lynn",
+   "ingles"
+  ],
+  [
+   "tops",
+   "tops"
+  ],
+  [
+   "foodland",
+   "foodland"
   ]
  ]
 }
