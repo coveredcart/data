@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "tag": "import-2026-12-14-wave-3",
+ "tag": "import-2026-12-14-stores-seed",
  "imported": "2026-12-14",
- "source": "Import 'wave-3' via data-import.sh \u2014 changed: browse-co.json browse-la.json browse-md.json browse-ms.json browse-nc.json browse-nd.json browse-ok.json browse-pa.json browse-wy.json la-apl.json nc-apl.json states.json",
+ "source": "Import 'stores-seed' via data-import.sh \u2014 changed: stores.json",
  "packs": {
   "ar-apl.json": {
    "rows": 19339,
@@ -135,6 +135,10 @@
   "states.json": {
    "rows": 25,
    "bytes": 6198
+  },
+  "stores.json": {
+   "rows": 2,
+   "bytes": 5866
   },
   "va-apl.json": {
    "rows": 16100,
