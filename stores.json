@@ -83,7 +83,7 @@
   },
   {
    "id": "hyvee",
-   "name": "Hy-Vee",
+   "name": "Hy-Vee & Strack & Van Til",
    "brands": [
     "Hy-Vee",
     "That's Smart"
@@ -167,7 +167,7 @@
   },
   {
    "id": "coborns",
-   "name": "Coborn's & Cash Wise",
+   "name": "Coborn's, Cash Wise & Marketplace Foods",
    "short": "Coborn's",
    "brands": [
     "Coborn's",
@@ -548,6 +548,17 @@
    "states": [
     "HI"
    ]
+  },
+  {
+   "id": "festivalfoods",
+   "name": "Festival Foods",
+   "brands": [
+    "Festival Foods",
+    "Essential Everyday"
+   ],
+   "states": [
+    "WI"
+   ]
   }
  ],
  "namePatterns": [
@@ -826,6 +837,26 @@
   [
    "foodland",
    "foodland"
+  ],
+  [
+   "strack & van til",
+   "hyvee"
+  ],
+  [
+   "strack and van til",
+   "hyvee"
+  ],
+  [
+   "strack",
+   "hyvee"
+  ],
+  [
+   "marketplace foods",
+   "coborns"
+  ],
+  [
+   "festival foods",
+   "festivalfoods"
   ]
  ]
 }

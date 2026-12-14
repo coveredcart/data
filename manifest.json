@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "tag": "import-2026-12-14-wave-4",
+ "tag": "import-2026-12-14-stores-fix",
  "imported": "2026-12-14",
- "source": "Import 'wave-4' via data-import.sh \u2014 changed: ak-apl.json az-apl.json browse-ak.json browse-al.json browse-az.json browse-ca.json browse-ct.json browse-de.json browse-fl.json browse-ga.json browse-hi.json browse-id.json browse-ma.json browse-me.json browse-mt.json browse-nh.json browse-nj.json browse-nm.json browse-nv.json browse-ny.json browse-or.json browse-ri.json browse-sc.json browse-tx.json browse-ut.json browse-vt.json browse-wa.json ca-apl.json ct-apl.json hi-apl.json ma-apl.json me-apl.json nh-apl.json nj-apl.json nm-apl.json ny-apl.json or-apl.json ri-apl.json sc-apl.json states.json stores.json tx-apl.json ut-apl.json vt-apl.json wa-apl.json",
+ "source": "Import 'stores-fix' via data-import.sh \u2014 changed: stores.json",
  "packs": {
   "ak-apl.json": {
    "rows": 11257,
@@ -294,7 +294,7 @@
   },
   "stores.json": {
    "rows": 2,
-   "bytes": 9315
+   "bytes": 9730
   },
   "tx-apl.json": {
    "rows": 19200,
