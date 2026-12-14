@@ -1,24 +1,72 @@
 {
  "schema": 1,
- "tag": "import-2026-12-14-stores-seed",
+ "tag": "import-2026-12-14-wave-4",
  "imported": "2026-12-14",
- "source": "Import 'stores-seed' via data-import.sh \u2014 changed: stores.json",
+ "source": "Import 'wave-4' via data-import.sh \u2014 changed: ak-apl.json az-apl.json browse-ak.json browse-al.json browse-az.json browse-ca.json browse-ct.json browse-de.json browse-fl.json browse-ga.json browse-hi.json browse-id.json browse-ma.json browse-me.json browse-mt.json browse-nh.json browse-nj.json browse-nm.json browse-nv.json browse-ny.json browse-or.json browse-ri.json browse-sc.json browse-tx.json browse-ut.json browse-vt.json browse-wa.json ca-apl.json ct-apl.json hi-apl.json ma-apl.json me-apl.json nh-apl.json nj-apl.json nm-apl.json ny-apl.json or-apl.json ri-apl.json sc-apl.json states.json stores.json tx-apl.json ut-apl.json vt-apl.json wa-apl.json",
  "packs": {
+  "ak-apl.json": {
+   "rows": 11257,
+   "bytes": 527568
+  },
   "ar-apl.json": {
    "rows": 19339,
    "bytes": 813541
+  },
+  "az-apl.json": {
+   "rows": 17755,
+   "bytes": 1114970
+  },
+  "browse-ak.json": {
+   "rows": 7,
+   "bytes": 42142
+  },
+  "browse-al.json": {
+   "rows": 6,
+   "bytes": 48380
   },
   "browse-ar.json": {
    "rows": 6,
    "bytes": 37524
   },
+  "browse-az.json": {
+   "rows": 6,
+   "bytes": 59216
+  },
+  "browse-ca.json": {
+   "rows": 6,
+   "bytes": 73380
+  },
   "browse-co.json": {
    "rows": 7,
    "bytes": 55939
   },
+  "browse-ct.json": {
+   "rows": 6,
+   "bytes": 59147
+  },
+  "browse-de.json": {
+   "rows": 6,
+   "bytes": 35003
+  },
+  "browse-fl.json": {
+   "rows": 7,
+   "bytes": 52312
+  },
+  "browse-ga.json": {
+   "rows": 6,
+   "bytes": 62186
+  },
+  "browse-hi.json": {
+   "rows": 6,
+   "bytes": 45960
+  },
   "browse-ia.json": {
    "rows": 13,
    "bytes": 74782
+  },
+  "browse-id.json": {
+   "rows": 6,
+   "bytes": 30574
   },
   "browse-il.json": {
    "rows": 5,
@@ -40,9 +88,17 @@
    "rows": 8,
    "bytes": 46939
   },
+  "browse-ma.json": {
+   "rows": 7,
+   "bytes": 53221
+  },
   "browse-md.json": {
    "rows": 6,
    "bytes": 67018
+  },
+  "browse-me.json": {
+   "rows": 6,
+   "bytes": 45484
   },
   "browse-mi.json": {
    "rows": 13,
@@ -60,6 +116,10 @@
    "rows": 7,
    "bytes": 52104
   },
+  "browse-mt.json": {
+   "rows": 6,
+   "bytes": 38233
+  },
   "browse-nc.json": {
    "rows": 6,
    "bytes": 52283
@@ -72,6 +132,26 @@
    "rows": 6,
    "bytes": 35635
   },
+  "browse-nh.json": {
+   "rows": 12,
+   "bytes": 57523
+  },
+  "browse-nj.json": {
+   "rows": 6,
+   "bytes": 39255
+  },
+  "browse-nm.json": {
+   "rows": 7,
+   "bytes": 46304
+  },
+  "browse-nv.json": {
+   "rows": 7,
+   "bytes": 37788
+  },
+  "browse-ny.json": {
+   "rows": 6,
+   "bytes": 133289
+  },
   "browse-oh.json": {
    "rows": 6,
    "bytes": 31213
@@ -80,9 +160,21 @@
    "rows": 6,
    "bytes": 63611
   },
+  "browse-or.json": {
+   "rows": 6,
+   "bytes": 58749
+  },
   "browse-pa.json": {
    "rows": 6,
    "bytes": 48920
+  },
+  "browse-ri.json": {
+   "rows": 7,
+   "bytes": 26720
+  },
+  "browse-sc.json": {
+   "rows": 7,
+   "bytes": 46119
   },
   "browse-sd.json": {
    "rows": 6,
@@ -92,9 +184,25 @@
    "rows": 6,
    "bytes": 45264
   },
+  "browse-tx.json": {
+   "rows": 10,
+   "bytes": 43980
+  },
+  "browse-ut.json": {
+   "rows": 7,
+   "bytes": 66748
+  },
   "browse-va.json": {
    "rows": 6,
    "bytes": 42690
+  },
+  "browse-vt.json": {
+   "rows": 6,
+   "bytes": 70741
+  },
+  "browse-wa.json": {
+   "rows": 7,
+   "bytes": 73758
   },
   "browse-wi.json": {
    "rows": 12,
@@ -108,6 +216,18 @@
    "rows": 8,
    "bytes": 51074
   },
+  "ca-apl.json": {
+   "rows": 6870,
+   "bytes": 310282
+  },
+  "ct-apl.json": {
+   "rows": 21004,
+   "bytes": 1118667
+  },
+  "hi-apl.json": {
+   "rows": 4124,
+   "bytes": 237678
+  },
   "il-apl.json": {
    "rows": 14249,
    "bytes": 770193
@@ -115,6 +235,14 @@
   "la-apl.json": {
    "rows": 12064,
    "bytes": 646573
+  },
+  "ma-apl.json": {
+   "rows": 23427,
+   "bytes": 1223642
+  },
+  "me-apl.json": {
+   "rows": 12864,
+   "bytes": 703145
   },
   "mi-apl.json": {
    "rows": 27070,
@@ -132,17 +260,61 @@
    "rows": 6328,
    "bytes": 378425
   },
+  "nh-apl.json": {
+   "rows": 8660,
+   "bytes": 455903
+  },
+  "nj-apl.json": {
+   "rows": 16060,
+   "bytes": 875409
+  },
+  "nm-apl.json": {
+   "rows": 19508,
+   "bytes": 965809
+  },
+  "ny-apl.json": {
+   "rows": 21731,
+   "bytes": 1480753
+  },
+  "or-apl.json": {
+   "rows": 14247,
+   "bytes": 735632
+  },
+  "ri-apl.json": {
+   "rows": 7240,
+   "bytes": 387948
+  },
+  "sc-apl.json": {
+   "rows": 12078,
+   "bytes": 509995
+  },
   "states.json": {
-   "rows": 25,
-   "bytes": 6198
+   "rows": 50,
+   "bytes": 12700
   },
   "stores.json": {
    "rows": 2,
-   "bytes": 5866
+   "bytes": 9315
+  },
+  "tx-apl.json": {
+   "rows": 19200,
+   "bytes": 915110
+  },
+  "ut-apl.json": {
+   "rows": 27632,
+   "bytes": 1509090
   },
   "va-apl.json": {
    "rows": 16100,
    "bytes": 905555
+  },
+  "vt-apl.json": {
+   "rows": 10453,
+   "bytes": 571771
+  },
+  "wa-apl.json": {
+   "rows": 8684,
+   "bytes": 471415
   }
  }
 }
