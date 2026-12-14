@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "tag": "import-2026-12-14-translation-fix",
+ "tag": "import-2026-12-14-wave-3",
  "imported": "2026-12-14",
- "source": "Import 'translation-fix' via data-import.sh \u2014 changed: browse-mn.json browse-ne.json browse-oh.json",
+ "source": "Import 'wave-3' via data-import.sh \u2014 changed: browse-co.json browse-la.json browse-md.json browse-ms.json browse-nc.json browse-nd.json browse-ok.json browse-pa.json browse-wy.json la-apl.json nc-apl.json states.json",
  "packs": {
   "ar-apl.json": {
    "rows": 19339,
@@ -11,6 +11,10 @@
   "browse-ar.json": {
    "rows": 6,
    "bytes": 37524
+  },
+  "browse-co.json": {
+   "rows": 7,
+   "bytes": 55939
   },
   "browse-ia.json": {
    "rows": 13,
@@ -32,6 +36,14 @@
    "rows": 10,
    "bytes": 50954
   },
+  "browse-la.json": {
+   "rows": 8,
+   "bytes": 46939
+  },
+  "browse-md.json": {
+   "rows": 6,
+   "bytes": 67018
+  },
   "browse-mi.json": {
    "rows": 13,
    "bytes": 59848
@@ -44,6 +56,18 @@
    "rows": 6,
    "bytes": 43131
   },
+  "browse-ms.json": {
+   "rows": 7,
+   "bytes": 52104
+  },
+  "browse-nc.json": {
+   "rows": 6,
+   "bytes": 52283
+  },
+  "browse-nd.json": {
+   "rows": 6,
+   "bytes": 41883
+  },
   "browse-ne.json": {
    "rows": 6,
    "bytes": 35635
@@ -51,6 +75,14 @@
   "browse-oh.json": {
    "rows": 6,
    "bytes": 31213
+  },
+  "browse-ok.json": {
+   "rows": 6,
+   "bytes": 63611
+  },
+  "browse-pa.json": {
+   "rows": 6,
+   "bytes": 48920
   },
   "browse-sd.json": {
    "rows": 6,
@@ -72,9 +104,17 @@
    "rows": 6,
    "bytes": 46636
   },
+  "browse-wy.json": {
+   "rows": 8,
+   "bytes": 51074
+  },
   "il-apl.json": {
    "rows": 14249,
    "bytes": 770193
+  },
+  "la-apl.json": {
+   "rows": 12064,
+   "bytes": 646573
   },
   "mi-apl.json": {
    "rows": 27070,
@@ -84,13 +124,17 @@
    "rows": 11342,
    "bytes": 604644
   },
+  "nc-apl.json": {
+   "rows": 16907,
+   "bytes": 891292
+  },
   "ne-apl.json": {
    "rows": 6328,
    "bytes": 378425
   },
   "states.json": {
-   "rows": 16,
-   "bytes": 3843
+   "rows": 25,
+   "bytes": 6198
   },
   "va-apl.json": {
    "rows": 16100,
