@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "tag": "import-2026-12-14-apl-cleanup",
- "imported": "2026-12-14",
- "source": "Import 'apl-cleanup' via data-import.sh \u2014 changed: removed legacy state-first duplicates: ak-apl.json ar-apl.json az-apl.json ca-apl.json ct-apl.json hi-apl.json il-apl.json la-apl.json ma-apl.json me-apl.json mi-apl.json mn-apl.json nc-apl.json ne-apl.json nh-apl.json nj-apl.json nm-apl.json ny-apl.json or-apl.json ri-apl.json sc-apl.json tx-apl.json ut-apl.json va-apl.json vt-apl.json wa-apl.json",
+ "tag": "import-2026-12-15-mi-zero-cleanup",
+ "imported": "2026-12-15",
+ "source": "Import 'mi-zero-cleanup' via manual surgical edit (Phase 2 review follow-up) \u2014 changed: removed junk APL code '0' ('Oatmeal Squares To be deleted') from apl-mi.json; manifest bytes updated for that pack",
  "packs": {
   "apl-ak.json": {
    "rows": 11257,
@@ -46,7 +46,7 @@
   },
   "apl-mi.json": {
    "rows": 27070,
-   "bytes": 1375483
+   "bytes": 1375441
   },
   "apl-mn.json": {
    "rows": 11342,
