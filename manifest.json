@@ -1,12 +1,116 @@
 {
  "schema": 1,
- "tag": "import-2026-12-14-wave-5",
+ "tag": "import-2026-12-14-apl-rename",
  "imported": "2026-12-14",
- "source": "Import 'wave-5' via data-import.sh \u2014 changed: browse-dc.json states.json stores.json",
+ "source": "Import 'apl-rename' via data-import.sh \u2014 changed: apl-ak.json apl-ar.json apl-az.json apl-ca.json apl-ct.json apl-hi.json apl-il.json apl-la.json apl-ma.json apl-me.json apl-mi.json apl-mn.json apl-nc.json apl-ne.json apl-nh.json apl-nj.json apl-nm.json apl-ny.json apl-or.json apl-ri.json apl-sc.json apl-tx.json apl-ut.json apl-va.json apl-vt.json apl-wa.json",
  "packs": {
   "ak-apl.json": {
    "rows": 11257,
    "bytes": 527568
+  },
+  "apl-ak.json": {
+   "rows": 11257,
+   "bytes": 527568
+  },
+  "apl-ar.json": {
+   "rows": 19339,
+   "bytes": 813541
+  },
+  "apl-az.json": {
+   "rows": 17755,
+   "bytes": 1114970
+  },
+  "apl-ca.json": {
+   "rows": 6870,
+   "bytes": 310282
+  },
+  "apl-ct.json": {
+   "rows": 21004,
+   "bytes": 1118667
+  },
+  "apl-hi.json": {
+   "rows": 4124,
+   "bytes": 237678
+  },
+  "apl-il.json": {
+   "rows": 14249,
+   "bytes": 770193
+  },
+  "apl-la.json": {
+   "rows": 12064,
+   "bytes": 646573
+  },
+  "apl-ma.json": {
+   "rows": 23427,
+   "bytes": 1223642
+  },
+  "apl-me.json": {
+   "rows": 12864,
+   "bytes": 703145
+  },
+  "apl-mi.json": {
+   "rows": 27070,
+   "bytes": 1375483
+  },
+  "apl-mn.json": {
+   "rows": 11342,
+   "bytes": 604644
+  },
+  "apl-nc.json": {
+   "rows": 16907,
+   "bytes": 891292
+  },
+  "apl-ne.json": {
+   "rows": 6328,
+   "bytes": 378425
+  },
+  "apl-nh.json": {
+   "rows": 8660,
+   "bytes": 455903
+  },
+  "apl-nj.json": {
+   "rows": 16060,
+   "bytes": 875409
+  },
+  "apl-nm.json": {
+   "rows": 19508,
+   "bytes": 965809
+  },
+  "apl-ny.json": {
+   "rows": 21731,
+   "bytes": 1480753
+  },
+  "apl-or.json": {
+   "rows": 14247,
+   "bytes": 735632
+  },
+  "apl-ri.json": {
+   "rows": 7240,
+   "bytes": 387948
+  },
+  "apl-sc.json": {
+   "rows": 12078,
+   "bytes": 509995
+  },
+  "apl-tx.json": {
+   "rows": 19200,
+   "bytes": 915110
+  },
+  "apl-ut.json": {
+   "rows": 27632,
+   "bytes": 1509090
+  },
+  "apl-va.json": {
+   "rows": 16100,
+   "bytes": 905555
+  },
+  "apl-vt.json": {
+   "rows": 10453,
+   "bytes": 571771
+  },
+  "apl-wa.json": {
+   "rows": 8684,
+   "bytes": 471415
   },
   "ar-apl.json": {
    "rows": 19339,
