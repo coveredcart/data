@@ -1,13 +1,9 @@
 {
  "schema": 1,
- "tag": "import-2026-12-14-apl-rename",
+ "tag": "import-2026-12-14-apl-cleanup",
  "imported": "2026-12-14",
- "source": "Import 'apl-rename' via data-import.sh \u2014 changed: apl-ak.json apl-ar.json apl-az.json apl-ca.json apl-ct.json apl-hi.json apl-il.json apl-la.json apl-ma.json apl-me.json apl-mi.json apl-mn.json apl-nc.json apl-ne.json apl-nh.json apl-nj.json apl-nm.json apl-ny.json apl-or.json apl-ri.json apl-sc.json apl-tx.json apl-ut.json apl-va.json apl-vt.json apl-wa.json",
+ "source": "Import 'apl-cleanup' via data-import.sh \u2014 changed: removed legacy state-first duplicates: ak-apl.json ar-apl.json az-apl.json ca-apl.json ct-apl.json hi-apl.json il-apl.json la-apl.json ma-apl.json me-apl.json mi-apl.json mn-apl.json nc-apl.json ne-apl.json nh-apl.json nj-apl.json nm-apl.json ny-apl.json or-apl.json ri-apl.json sc-apl.json tx-apl.json ut-apl.json va-apl.json vt-apl.json wa-apl.json",
  "packs": {
-  "ak-apl.json": {
-   "rows": 11257,
-   "bytes": 527568
-  },
   "apl-ak.json": {
    "rows": 11257,
    "bytes": 527568
@@ -111,14 +107,6 @@
   "apl-wa.json": {
    "rows": 8684,
    "bytes": 471415
-  },
-  "ar-apl.json": {
-   "rows": 19339,
-   "bytes": 813541
-  },
-  "az-apl.json": {
-   "rows": 17755,
-   "bytes": 1114970
   },
   "browse-ak.json": {
    "rows": 7,
@@ -324,78 +312,6 @@
    "rows": 8,
    "bytes": 51074
   },
-  "ca-apl.json": {
-   "rows": 6870,
-   "bytes": 310282
-  },
-  "ct-apl.json": {
-   "rows": 21004,
-   "bytes": 1118667
-  },
-  "hi-apl.json": {
-   "rows": 4124,
-   "bytes": 237678
-  },
-  "il-apl.json": {
-   "rows": 14249,
-   "bytes": 770193
-  },
-  "la-apl.json": {
-   "rows": 12064,
-   "bytes": 646573
-  },
-  "ma-apl.json": {
-   "rows": 23427,
-   "bytes": 1223642
-  },
-  "me-apl.json": {
-   "rows": 12864,
-   "bytes": 703145
-  },
-  "mi-apl.json": {
-   "rows": 27070,
-   "bytes": 1375483
-  },
-  "mn-apl.json": {
-   "rows": 11342,
-   "bytes": 604644
-  },
-  "nc-apl.json": {
-   "rows": 16907,
-   "bytes": 891292
-  },
-  "ne-apl.json": {
-   "rows": 6328,
-   "bytes": 378425
-  },
-  "nh-apl.json": {
-   "rows": 8660,
-   "bytes": 455903
-  },
-  "nj-apl.json": {
-   "rows": 16060,
-   "bytes": 875409
-  },
-  "nm-apl.json": {
-   "rows": 19508,
-   "bytes": 965809
-  },
-  "ny-apl.json": {
-   "rows": 21731,
-   "bytes": 1480753
-  },
-  "or-apl.json": {
-   "rows": 14247,
-   "bytes": 735632
-  },
-  "ri-apl.json": {
-   "rows": 7240,
-   "bytes": 387948
-  },
-  "sc-apl.json": {
-   "rows": 12078,
-   "bytes": 509995
-  },
   "states.json": {
    "rows": 51,
    "bytes": 12925
@@ -403,26 +319,6 @@
   "stores.json": {
    "rows": 2,
    "bytes": 9750
-  },
-  "tx-apl.json": {
-   "rows": 19200,
-   "bytes": 915110
-  },
-  "ut-apl.json": {
-   "rows": 27632,
-   "bytes": 1509090
-  },
-  "va-apl.json": {
-   "rows": 16100,
-   "bytes": 905555
-  },
-  "vt-apl.json": {
-   "rows": 10453,
-   "bytes": 571771
-  },
-  "wa-apl.json": {
-   "rows": 8684,
-   "bytes": 471415
   }
  }
 }
