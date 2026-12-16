@@ -353,8 +353,8 @@
   "name": "South Dakota",
   "tier": 2,
   "browseFile": "data/browse-sd.json",
-  "sourceNote": "South Dakota WIC Approved Food Guide — updated December 2025 (South Dakota Department of Health)",
-  "sourceDate": "December 2025"
+  "sourceNote": "South Dakota WIC Approved Food Guide — 2026, changes effective January 1, 2026 (South Dakota Department of Health)",
+  "sourceDate": "January 1, 2026"
  },
  {
   "code": "TN",

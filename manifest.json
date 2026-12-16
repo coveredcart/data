@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "tag": "import-2026-12-16-in-food-card-2025",
+ "tag": "import-2026-12-16-sd-food-guide-2026",
  "imported": "2026-12-16",
- "source": "Import 'in-food-card-2025' via data-import.sh \u2014 changed: browse-in.json states.json",
+ "source": "Import 'sd-food-guide-2026' via data-import.sh \u2014 changed: browse-sd.json states.json",
  "packs": {
   "apl-ak.json": {
    "rows": 11257,
@@ -274,7 +274,7 @@
   },
   "browse-sd.json": {
    "rows": 6,
-   "bytes": 40768
+   "bytes": 47420
   },
   "browse-tn.json": {
    "rows": 6,
@@ -314,7 +314,7 @@
   },
   "states.json": {
    "rows": 51,
-   "bytes": 12925
+   "bytes": 12945
   },
   "stores.json": {
    "rows": 2,
