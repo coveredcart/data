@@ -123,8 +123,8 @@
   "name": "Indiana",
   "tier": 2,
   "browseFile": "data/browse-in.json",
-  "sourceNote": "Indiana WIC Food Card v1.4 — effective October 30, 2024 (Indiana Department of Health)",
-  "sourceDate": "October 30, 2024"
+  "sourceNote": "Indiana WIC Food Card — 2025, effective October 1, 2025 (Indiana Department of Health)",
+  "sourceDate": "October 1, 2025"
  },
  {
   "code": "IA",

@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "tag": "import-2026-12-15-mi-zero-cleanup",
- "imported": "2026-12-15",
- "source": "Import 'mi-zero-cleanup' via manual surgical edit (Phase 2 review follow-up) \u2014 changed: removed junk APL code '0' ('Oatmeal Squares To be deleted') from apl-mi.json; manifest bytes updated for that pack",
+ "tag": "import-2026-12-16-in-food-card-2025",
+ "imported": "2026-12-16",
+ "source": "Import 'in-food-card-2025' via data-import.sh \u2014 changed: browse-in.json states.json",
  "packs": {
   "apl-ak.json": {
    "rows": 11257,
@@ -170,7 +170,7 @@
   },
   "browse-in.json": {
    "rows": 6,
-   "bytes": 41596
+   "bytes": 41595
   },
   "browse-ks.json": {
    "rows": 6,
