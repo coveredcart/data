@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "tag": "import-2026-12-18-store-locations",
+ "tag": "import-2026-12-18-store-locations-fix",
  "imported": "2026-12-18",
- "source": "Import 'store-locations' via data-import.sh \u2014 changed: stores-geo-ak.json stores-geo-al.json stores-geo-ar.json stores-geo-az.json stores-geo-ca.json stores-geo-co.json stores-geo-ct.json stores-geo-dc.json stores-geo-de.json stores-geo-fl.json stores-geo-ga.json stores-geo-hi.json stores-geo-ia.json stores-geo-id.json stores-geo-il.json stores-geo-in.json stores-geo-ks.json stores-geo-ky.json stores-geo-la.json stores-geo-ma.json stores-geo-md.json stores-geo-me.json stores-geo-mi.json stores-geo-mn.json stores-geo-mo.json stores-geo-ms.json stores-geo-mt.json stores-geo-nc.json stores-geo-nd.json stores-geo-ne.json stores-geo-nh.json stores-geo-nj.json stores-geo-nm.json stores-geo-nv.json stores-geo-ny.json stores-geo-oh.json stores-geo-ok.json stores-geo-or.json stores-geo-pa.json stores-geo-ri.json stores-geo-sc.json stores-geo-sd.json stores-geo-tn.json stores-geo-tx.json stores-geo-ut.json stores-geo-va.json stores-geo-vt.json stores-geo-wa.json stores-geo-wi.json stores-geo-wv.json stores-geo-wy.json",
+ "source": "Import 'store-locations-fix' via data-import.sh \u2014 changed: stores-geo-il.json",
  "packs": {
   "apl-ak.json": {
    "rows": 11257,
@@ -373,8 +373,8 @@
    "bytes": 3541
   },
   "stores-geo-il.json": {
-   "rows": 708,
-   "bytes": 19866
+   "rows": 707,
+   "bytes": 19833
   },
   "stores-geo-in.json": {
    "rows": 475,
