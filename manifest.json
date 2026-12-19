@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "tag": "import-2026-12-18-store-locations-fix",
- "imported": "2026-12-18",
- "source": "Import 'store-locations-fix' via data-import.sh \u2014 changed: stores-geo-il.json",
+ "tag": "import-2026-12-19-store-addresses",
+ "imported": "2026-12-19",
+ "source": "Import 'store-addresses' via data-import.sh \u2014 changed: stores-geo-ak.json stores-geo-al.json stores-geo-ar.json stores-geo-az.json stores-geo-ca.json stores-geo-co.json stores-geo-ct.json stores-geo-dc.json stores-geo-de.json stores-geo-fl.json stores-geo-ga.json stores-geo-hi.json stores-geo-ia.json stores-geo-id.json stores-geo-il.json stores-geo-in.json stores-geo-ks.json stores-geo-ky.json stores-geo-la.json stores-geo-ma.json stores-geo-md.json stores-geo-me.json stores-geo-mi.json stores-geo-mn.json stores-geo-mo.json stores-geo-ms.json stores-geo-mt.json stores-geo-nc.json stores-geo-nd.json stores-geo-ne.json stores-geo-nh.json stores-geo-nj.json stores-geo-nm.json stores-geo-nv.json stores-geo-ny.json stores-geo-oh.json stores-geo-ok.json stores-geo-or.json stores-geo-pa.json stores-geo-ri.json stores-geo-sc.json stores-geo-sd.json stores-geo-tn.json stores-geo-tx.json stores-geo-ut.json stores-geo-va.json stores-geo-vt.json stores-geo-wa.json stores-geo-wi.json stores-geo-wv.json stores-geo-wy.json",
  "packs": {
   "apl-ak.json": {
    "rows": 11257,
@@ -317,208 +317,208 @@
    "bytes": 12945
   },
   "stores-geo-ak.json": {
-   "rows": 52,
-   "bytes": 1704
+   "rows": 53,
+   "bytes": 2752
   },
   "stores-geo-al.json": {
-   "rows": 393,
-   "bytes": 11403
+   "rows": 392,
+   "bytes": 20046
   },
   "stores-geo-ar.json": {
    "rows": 234,
-   "bytes": 6796
+   "bytes": 12043
   },
   "stores-geo-az.json": {
-   "rows": 544,
-   "bytes": 16163
+   "rows": 545,
+   "bytes": 30375
   },
   "stores-geo-ca.json": {
    "rows": 1940,
-   "bytes": 57845
+   "bytes": 101064
   },
   "stores-geo-co.json": {
    "rows": 409,
-   "bytes": 12193
+   "bytes": 21479
   },
   "stores-geo-ct.json": {
-   "rows": 206,
-   "bytes": 6360
+   "rows": 207,
+   "bytes": 10946
   },
   "stores-geo-dc.json": {
-   "rows": 45,
-   "bytes": 1459
+   "rows": 32,
+   "bytes": 2069
   },
   "stores-geo-de.json": {
-   "rows": 66,
-   "bytes": 2060
+   "rows": 67,
+   "bytes": 3647
   },
   "stores-geo-fl.json": {
-   "rows": 1891,
-   "bytes": 53441
+   "rows": 1896,
+   "bytes": 103129
   },
   "stores-geo-ga.json": {
    "rows": 862,
-   "bytes": 24500
+   "bytes": 44611
   },
   "stores-geo-hi.json": {
    "rows": 47,
-   "bytes": 1567
+   "bytes": 2402
   },
   "stores-geo-ia.json": {
-   "rows": 281,
-   "bytes": 7839
+   "rows": 278,
+   "bytes": 13553
   },
   "stores-geo-id.json": {
    "rows": 115,
-   "bytes": 3541
+   "bytes": 6221
   },
   "stores-geo-il.json": {
-   "rows": 707,
-   "bytes": 19833
+   "rows": 703,
+   "bytes": 35772
   },
   "stores-geo-in.json": {
-   "rows": 475,
-   "bytes": 13473
+   "rows": 474,
+   "bytes": 23833
   },
   "stores-geo-ks.json": {
    "rows": 207,
-   "bytes": 5934
+   "bytes": 10934
   },
   "stores-geo-ky.json": {
-   "rows": 357,
-   "bytes": 10512
+   "rows": 356,
+   "bytes": 17577
   },
   "stores-geo-la.json": {
-   "rows": 270,
-   "bytes": 7972
+   "rows": 271,
+   "bytes": 13630
   },
   "stores-geo-ma.json": {
-   "rows": 368,
-   "bytes": 11170
+   "rows": 365,
+   "bytes": 18326
   },
   "stores-geo-md.json": {
-   "rows": 459,
-   "bytes": 13237
+   "rows": 457,
+   "bytes": 23339
   },
   "stores-geo-me.json": {
    "rows": 137,
-   "bytes": 4257
+   "bytes": 6825
   },
   "stores-geo-mi.json": {
-   "rows": 691,
-   "bytes": 19474
+   "rows": 689,
+   "bytes": 35221
   },
   "stores-geo-mn.json": {
-   "rows": 395,
-   "bytes": 10913
+   "rows": 396,
+   "bytes": 19366
   },
   "stores-geo-mo.json": {
-   "rows": 390,
-   "bytes": 11099
+   "rows": 391,
+   "bytes": 19305
   },
   "stores-geo-ms.json": {
    "rows": 140,
-   "bytes": 4162
+   "bytes": 7271
   },
   "stores-geo-mt.json": {
    "rows": 90,
-   "bytes": 2898
+   "bytes": 4801
   },
   "stores-geo-nc.json": {
    "rows": 1129,
-   "bytes": 32731
+   "bytes": 55738
   },
   "stores-geo-nd.json": {
    "rows": 41,
-   "bytes": 1352
+   "bytes": 2259
   },
   "stores-geo-ne.json": {
    "rows": 141,
-   "bytes": 4095
+   "bytes": 6736
   },
   "stores-geo-nh.json": {
    "rows": 140,
-   "bytes": 4327
+   "bytes": 6886
   },
   "stores-geo-nj.json": {
    "rows": 392,
-   "bytes": 11555
+   "bytes": 19248
   },
   "stores-geo-nm.json": {
    "rows": 118,
-   "bytes": 3662
+   "bytes": 6874
   },
   "stores-geo-nv.json": {
    "rows": 190,
-   "bytes": 5768
+   "bytes": 10675
   },
   "stores-geo-ny.json": {
    "rows": 749,
-   "bytes": 21469
+   "bytes": 37407
   },
   "stores-geo-oh.json": {
    "rows": 840,
-   "bytes": 24054
+   "bytes": 42044
   },
   "stores-geo-ok.json": {
    "rows": 227,
-   "bytes": 6826
+   "bytes": 12384
   },
   "stores-geo-or.json": {
    "rows": 276,
-   "bytes": 8283
+   "bytes": 15807
   },
   "stores-geo-pa.json": {
    "rows": 848,
-   "bytes": 24400
+   "bytes": 41739
   },
   "stores-geo-ri.json": {
    "rows": 53,
-   "bytes": 1749
+   "bytes": 2764
   },
   "stores-geo-sc.json": {
    "rows": 546,
-   "bytes": 15978
+   "bytes": 26741
   },
   "stores-geo-sd.json": {
    "rows": 55,
-   "bytes": 1688
+   "bytes": 2703
   },
   "stores-geo-tn.json": {
    "rows": 585,
-   "bytes": 16910
+   "bytes": 28918
   },
   "stores-geo-tx.json": {
    "rows": 1522,
-   "bytes": 42093
+   "bytes": 78936
   },
   "stores-geo-ut.json": {
    "rows": 146,
-   "bytes": 4427
+   "bytes": 7825
   },
   "stores-geo-va.json": {
    "rows": 865,
-   "bytes": 25162
+   "bytes": 43805
   },
   "stores-geo-vt.json": {
    "rows": 50,
-   "bytes": 1579
+   "bytes": 2528
   },
   "stores-geo-wa.json": {
    "rows": 495,
-   "bytes": 14839
+   "bytes": 27477
   },
   "stores-geo-wi.json": {
    "rows": 396,
-   "bytes": 11451
+   "bytes": 19731
   },
   "stores-geo-wv.json": {
    "rows": 143,
-   "bytes": 4276
+   "bytes": 6871
   },
   "stores-geo-wy.json": {
    "rows": 45,
-   "bytes": 1492
+   "bytes": 2413
   },
   "stores.json": {
    "rows": 2,
